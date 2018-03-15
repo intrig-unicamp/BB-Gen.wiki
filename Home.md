@@ -7,8 +7,8 @@ BB-Gen is simple CLI based packet crafter written in Python over Scapy library. 
 step 1: $ `sudo apt-get install git`  
 step 2: $ `git clone https://github.com/intrig-unicamp/BB-Gen.git`  
 step 3: $ `sudo ./dependencies.py`  
-step 3: $ `cd BB-Gen`  
-step 4: $ `python main.py`  
+step 4: $ `cd BB-Gen`  
+step 5: $ `python main.py`  
 
 ## BB-Gen supported protocols:
 

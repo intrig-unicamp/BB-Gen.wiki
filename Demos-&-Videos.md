@@ -1,7 +1,7 @@
 ## **Tutorials:**  
 
-* Installation: https://www.youtube.com/watch?v= 
+* Installation: https://youtu.be/amoGBOBdwVI 
 
 ## **Videos:**
 
-* MACSAD Use Case: https://www.youtube.com/watch?v= 
+* MACSAD Use Case: 

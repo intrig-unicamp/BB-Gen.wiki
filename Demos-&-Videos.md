@@ -1,6 +1,6 @@
 ## **Tutorials:**  
 
-* Installation: https://youtu.be/amoGBOBdwVI 
+* Installation: https://www.youtube.com/watch?v=amoGBOBdwVI 
 
 ## **Videos:**
 

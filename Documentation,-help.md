@@ -66,6 +66,10 @@ Defines the required packet size. In case of more than one, separated the list w
 
 The default value is: 64
 
+    -p4  
+
+Specify a P4 code to autogenerates the traces.
+
     -u , --usecase        
 
 Defines the specific use case Trace format to be used. BB-Gen has implemented MACSAD use case if it is selected, the Trace file format will be according to the project specification. The available options are:
